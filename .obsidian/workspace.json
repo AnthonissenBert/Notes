@@ -15,7 +15,10 @@
               "state": {
                 "file": "DGH/2026-12-12.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "2026-12-12"
